@@ -13,8 +13,7 @@ set_site_information(
     author="Noah Hover",
     description="A VFR weather planner that checks forecast conditions between two airports.",
     sources="Drafter documentation and StackOverflow.",
-    #plan.pdf
-    planning="",
+    planning="plan.pdf",
     links=["https://github.com/notabrit/flight-checker"]
 )
 hide_debug_information()
